@@ -1,0 +1,490 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+nav{
+  position: fixed;
+  top: 0;
+  left: 0;
+    display: flex;
+    flex-flow: row;
+    justify-content: space-around;
+   background-color: white;
+   width: 100%;
+    height: 60px;
+    z-index: 50;
+    text-decoration: none;
+   
+  
+}
+.a1:hover,
+.b1:hover,
+.c1:hover,
+.d1:hover{
+  color: rgb(182, 106, 67);
+  transform: scale(1.05);
+}
+.a1,
+.b1r,
+.c1,
+.d1{ transition: 0.3s ease;}
+
+
+nav a{
+    color: black;
+    font-style:inherit;
+    font-size: medium;
+    text-decoration: wavy;
+     padding-top: 20px;
+}
+  main img{
+    height: auto;
+    width: 100%;
+    position: relative;
+  } 
+  .home{
+    position: relative;
+   display: flex;}
+.homec{
+position: absolute; 
+}  
+  
+  
+  .title{
+  position: absolute; 
+    color: black;}
+    .title{
+        right: 30%;
+        top: 18%;
+        font-size: 40px;
+        font-style: italic;
+    }
+    .caption{
+        position: absolute; 
+         color: black;
+        right: 30%;
+        top: 25%;
+        font-style: italic;
+        text-decoration: underline;
+    }
+    .relate{
+        position: absolute; 
+         color: black;
+        right:18%;
+        top: 40%;
+        font-style: italic;
+       font-weight: bold;
+       font-size: 40px;
+
+    }
+    .rish{
+        position: absolute;
+        color: black;
+        right:28%;
+        top: 50%;
+        font-style: italic;
+      font-weight: lighter;
+       font-size: 35px;
+    }
+    .button{
+        position: absolute;
+        right:20%;
+        top: 90%;
+      font-size: 30px;
+       font-family: Arial;
+       color: aliceblue;
+       align-items: center;
+        background-color: wheat;
+        padding-left: 10px;
+       z-index: 100;
+        border-radius: 30px;
+         transition: 0.3s ease;
+        text-decoration: none;}
+.button:hover{
+    background-color:black;
+    transform: scale(1.05);
+}
+
+        
+       
+        
+    
+    .under{
+      position:absolute;
+       right:37%;
+        top: 70%;
+        font-style: italic;
+    }
+   .home .fa-brands{
+    position:absolute;
+    
+       right:40%;
+        top: 70%;
+   }
+
+    .home .fa-solid{
+      position:absolute;
+      right:35%;
+        top: 70%;
+         
+    }
+   .wear{
+     position:absolute;
+      right:32%;
+        top: 70%;
+        font-style: italic;
+        
+    }
+   .home .fa-regular{
+    position:absolute;
+    right:30%;
+    top:70%;
+   }
+   .ambient{
+    position: absolute;
+right:26%;
+    top:70%;
+    padding: 0;
+    margin: 0;
+    font-style: italic;
+   }
+   .meet{
+    position: absolute;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 20px;
+    right:14%;
+    top:80%;
+    padding: 0;
+    margin: 0;
+   }
+#portfolio{
+  height: 100vh;
+  position: relative;
+  overflow: visible;
+}
+
+  
+
+
+  .first img{
+    width: 100%;
+  height: auto;
+  display: flex;  
+  position: absolute;  
+    
+  }
+  .first h1{
+      position: absolute;
+  margin-top: 20px;
+  left: 44%;
+  
+  font-size: 60px;
+  color: black;  /* visible banane ke liye */
+  font-style: italic;
+  }
+
+.heading{
+
+
+  
+}
+#model{
+display: flex;
+position: relative;
+   width: 100%;
+   height: auto;
+   
+   
+}
+.kylie {
+
+  display:flex;
+  margin-top: 150px;
+margin-left: 50px;
+    width:100%;
+    max-width: 300px;
+    height: auto;
+  border-radius: 30px;
+   
+}
+.mono p{
+  margin-top: 200px;
+  margin-left: 10px;
+  font-style: italic;
+
+}
+
+  
+
+ .tradition{
+
+  
+  margin-top: 110px;
+margin-left: 750px;
+    width:100%;
+    max-width: 250px;
+    height: auto;
+  border-radius: 30px;
+
+}
+#trade{
+  position: absolute;
+}
+#trade .root{
+  
+  margin-top: 200px;
+  margin-left: 1035px  ;
+  font-style: italic;
+  font-size: 20px;
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+}
+
+
+.vintage{
+  
+  margin-top: 15px;
+  margin-left: 80%;
+    width:100%;
+    max-width: 220px;
+    height: auto;
+  border-radius: 30px;
+}
+.vintage,.uni,.kylie,.tradition img{
+   box-shadow: 0 4px 10px black;
+   
+}
+
+
+#shape{
+  display: flex;
+   width: 100%;
+   height: auto;
+   position: relative;
+   }
+   #vin .old{
+margin-top: 200px;
+  margin-left: 10px;
+  font-style: italic;
+}
+#vin{
+  position: absolute;
+}
+
+.style{
+  display: flex;
+position: absolute;
+   width: 100%;
+   height: auto;
+   
+}
+    
+.uni{
+  
+  margin: 15px;
+  margin-left: 100px;
+    width:100%;
+    max-width: 187px;
+    height: auto;
+  border-radius: 30px;
+}
+
+.vedio{
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+}
+video{
+  
+margin-left: 600px;
+margin-top: 200px;
+width: 100%;
+max-width: 300px;
+height: auto;
+border-radius: 30px;
+z-index: 10;
+position: relative;
+}
+/* about */
+ #contact ,#about{
+  height: 100vh;
+  width: auto;
+  background-color: white;
+  padding: 0;
+  margin: 0;
+}
+.us {
+  font-style: italic;
+margin: 20px auto;
+margin-left: 37%;
+margin-top: 70px;
+font-size: 100px;
+
+  
+}
+.fact{
+  margin-left: 15%;
+margin-top: 5%;
+font-size: 20px;
+color: rgb(245, 200, 179);
+text-shadow: 2px 2px 2px rgba(233, 12, 75, 0.084);
+
+}
+.fact span{
+  display: block;
+}
+.dus{
+  margin-left: 15%;
+}
+#project{
+  display: flex;
+  flex-direction: row ;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+#logo{
+  display: flex;
+  flex-direction:row ;
+  gap: 200px; 
+  justify-content: center;
+  align-items: center;
+
+}
+
+.award,.photo,.tv,.champ{
+  margin-top: 50px;
+  font-size: 100px;
+  color: wheat;
+}
+.num{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-top: 80px;
+  font-size: 100px;
+  gap: 200px;
+  
+}
+.name{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin-top: 80px;
+  font-size: 30px;
+  gap: 100px;
+  color: burlywood;
+}
+#contact img{
+  width: 100%;
+  position: absolute;
+}
+#contact h1{
+  position: absolute;
+  
+margin-left: 40%;
+  margin-top: 10px ;
+  font-size: 60px;
+
+
+}
+#conact{
+  position: relative;
+  
+}
+#footer{  
+  height: 50vh;
+  background-color: blueviolet;
+  display: flex;
+  
+  align-items: self-start;
+  flex-direction: column;
+   justify-content:center;
+  font-size: 30px;
+  gap: 20px;
+  color: burlywood;
+}
+#footer p{
+  margin-top: 10px;;
+  
+}
+#info{
+  height: 50vh;
+  
+}
+.abc{
+  display: flex;
+
+
+}
+.top{
+  display: flex;
+  flex-direction: row;
+  gap: 200px; 
+  justify-content:flex-start;
+  align-items: center;
+  margin-left: 200px;
+font-size: 40px;
+}
+#info{display: flex;
+  flex-direction:row ;
+  gap: 300px;} 
+#info img{
+width: 100%;
+max-width: 200px;
+margin-top: 120px;
+margin-left: 20px;
+
+} #info img:hover{
+  transform: scale(1.10);
+}
+#info img{
+  transform: scale(1.0);
+}
+
+  
+
+.abc{display: flex;
+  flex-direction: row;
+
+    gap: 20px; 
+  justify-content:flex-start;
+  
+  margin-left: 200px;
+  font-size: 20px;
+
+
+}
+.albert{
+  justify-content: right;
+  align-items: normal;
+  width:100%;
+  max-width: 250px;
+  
+}
+.call{
+  justify-content: right;
+  align-items: normal;
+width: 100%;
+max-width: 50px;
+margin-left: 120px;
+  
+}
+.offer{
+  justify-content: right;
+  align-items: normal;
+  width:100%;
+  max-width: 250px;
+  margin-left: 250px;
+}
+#contact{
+  background-color: wheat;
+  overflow: hidden;
+}
+
+
